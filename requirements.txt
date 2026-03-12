@@ -1,0 +1,12 @@
+# مكتبات أساسية
+requests>=2.28.0
+urllib3>=1.26.0
+pycryptodome>=3.15.0
+protobuf>=4.21.0
+
+# مكتبات إضافية
+psutil>=5.9.0
+PyJWT>=2.6.0
+
+# مكتبة التيليجرام (اختياري)
+pyTelegramBotAPI>=4.19.1
